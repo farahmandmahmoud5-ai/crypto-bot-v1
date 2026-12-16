@@ -34,3 +34,4 @@ jobs:
           git add reports/ || true
           git diff --quiet && git diff --staged --quiet || git commit -m "Update state $(date)"
           git push || true
+          # trigger run
